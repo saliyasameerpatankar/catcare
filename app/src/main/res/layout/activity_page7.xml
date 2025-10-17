@@ -7,7 +7,7 @@
     android:orientation="vertical"
     android:background="@android:color/white"
     android:padding="16dp"
-    tools:context="com.saveetha.myapp.ui.auth.Page77">
+    tools:context="com.simats.myapp.ui.auth.Page77">
 
     <!-- Top Bar -->
     <LinearLayout
@@ -41,7 +41,8 @@
             android:layout_width="24dp"
             android:layout_height="24dp"
             android:src="@drawable/editpencil"
-            android:contentDescription="Edit" />
+            android:contentDescription="Edit"
+            android:visibility="gone"/>
     </LinearLayout>
 
     <!-- Pet Image and Details -->

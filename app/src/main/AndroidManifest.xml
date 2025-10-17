@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.saveetha.myapp">
+    package="com.simats.myapp">
 
     <!-- 📌 Minimum and Target SDK -->
     <uses-sdk
@@ -50,51 +50,53 @@
 
         <!-- 📸 Photo Booth -->
         <activity
-            android:name=".ui.FullscreenPhotoActivity"
+            android:name="com.simats.myapp.ui.FullscreenPhotoActivity"
             android:exported="false"
             android:theme="@style/Theme.Myapp" />
         <activity
-            android:name=".ui.PhotoBoothActivity"
+            android:name="com.simats.myapp.ui.auth.PhotoBoothActivity"
             android:exported="false" />
 
         <!-- 🐾 Weight Tracking -->
         <activity
-            android:name=".ui.health.WeightTrackingActivity"
+            android:name="com.simats.myapp.ui.health.WeightTrackingActivity"
             android:exported="false" />
 
         <!-- 🩺 Vet Appointments -->
-        <activity android:name=".ui.auth.VetAppointmentCreatedActivity" android:exported="false" />
-        <activity android:name=".ui.VetVisitCreatingActivity" android:exported="false" />
-        <activity android:name=".NoVetVisitYetActivity" android:exported="false" />
-        <activity android:name=".ui.GroomingScheduleActivity" android:exported="false" />
+        <activity android:name="com.simats.myapp.ui.auth.VetAppointmentCreatedActivity" android:exported="false" />
+        <activity android:name="com.simats.myapp.ui.VetVisitCreatingActivity" android:exported="false" />
+        <activity android:name="com.simats.myapp.NoVetVisitYetActivity" android:exported="false" />
+        <activity android:name="com.simats.myapp.ui.GroomingScheduleActivity" android:exported="false" />
 
         <!-- 📄 Cat Profile & Other Pages -->
-        <activity android:name=".Page5" android:exported="false" android:label="Update Cat Profile" />
-        <activity android:name=".page4" android:exported="false" />
-        <activity android:name=".page3" android:exported="false" />
-        <activity android:name=".ui.auth.page2" android:exported="false" />
-        <activity android:name=".ui.auth.page1" android:exported="false" />
-        <activity android:name=".page12" android:exported="false" />
-        <activity android:name=".page11" android:exported="false" />
-        <activity android:name=".page9" android:exported="false" />
-        <activity android:name=".activity_page8" android:exported="false" />
-        <activity android:name=".activity8" android:exported="false" />
-        <activity android:name=".page8" android:exported="false" />
-        <activity android:name=".ui.auth.Page77" android:exported="false" />
-        <activity android:name=".Page6" android:exported="false" />
-        <activity android:name=".item_start" android:exported="false" />
+        <activity android:name="com.simats.myapp.Page5" android:exported="false" android:label="Update Cat Profile" />
+        <activity android:name="com.simats.myapp.page4" android:exported="false" />
+        <activity android:name="com.simats.myapp.page3" android:exported="false" />
+        <activity android:name="com.simats.myapp.ui.auth.page2" android:exported="false" />
+        <activity android:name="com.simats.myapp.ui.auth.page1" android:exported="false" />
+        <activity android:name="com.simats.myapp.page12" android:exported="false" />
+        <activity android:name="com.simats.myapp.page11" android:exported="false" />
+        <activity android:name="com.simats.myapp.page9" android:exported="false" />
+        <activity android:name="com.simats.myapp.activity_page8" android:exported="false" />
+        <activity android:name="com.simats.myapp.activity8" android:exported="false" />
+        <activity android:name="com.simats.myapp.page8" android:exported="false" />
+        <activity android:name="com.simats.myapp.ui.auth.Page77" android:exported="false" />
+        <activity android:name="com.simats.myapp.Page6" android:exported="false" />
+        <activity android:name="com.simats.myapp.item_start" android:exported="false" />
 
-        <!-- 🚀 Main Launcher -->
+        <!-- Launcher -->
         <activity
-            android:name=".MainActivity"
+            android:name="com.simats.myapp.SubscriptionActivity"
             android:exported="true"
-            android:label="@string/app_name"
             android:theme="@style/Theme.Myapp">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity android:name="com.simats.myapp.MainActivity" />
+
 
     </application>
 </manifest>

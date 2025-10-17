@@ -61,7 +61,7 @@
         android:layout_marginBottom="12dp" />
 
     <!-- Graph -->
-    <com.saveetha.myapp.ui.health.WeightGraphView
+    <com.simats.myapp.ui.health.WeightGraphView
         android:id="@+id/weightGraph"
         android:layout_width="match_parent"
         android:layout_height="200dp"

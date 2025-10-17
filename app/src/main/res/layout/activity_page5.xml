@@ -23,45 +23,6 @@
             android:layout_marginBottom="24dp" />
 
         <!-- Profile Image + Upload Icon -->
-        <FrameLayout
-            android:layout_width="130dp"
-            android:layout_height="130dp"
-            android:layout_gravity="center"
-            android:layout_marginBottom="8dp">
-
-            <ImageView
-                android:id="@+id/cat_placeholder"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:background="@drawable/circle_bg"
-                android:scaleType="fitCenter"
-                android:src="@drawable/cat_logo"
-                android:contentDescription="Cat photo" />
-
-            <ImageView
-                android:id="@+id/upload_icon"
-                android:layout_width="40dp"
-                android:layout_height="40dp"
-                android:layout_gravity="bottom|end"
-                android:layout_margin="8dp"
-                android:background="@drawable/circle_bg"
-                android:backgroundTint="#8A2BE2"
-                android:contentDescription="Upload cat photo"
-                android:padding="8dp"
-                android:src="@drawable/ic_camera"
-                android:tint="#FFFFFF" />
-
-        </FrameLayout>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Upload Photo"
-            android:textColor="#666"
-            android:textSize="14sp"
-            android:gravity="center"
-            android:layout_gravity="center"
-            android:layout_marginBottom="24dp" />
 
         <!-- Input Fields -->
         <EditText

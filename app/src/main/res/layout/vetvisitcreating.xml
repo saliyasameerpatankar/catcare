@@ -166,7 +166,10 @@
                     android:layout_marginTop="8dp"
                     android:background="@drawable/edittext_bg"
                     android:hint="Phone number"
-                    android:inputType="phone" />
+                    android:inputType="phone"
+                android:maxLength="10"
+                android:digits="0123456789"
+                />
 
                 <!-- Last Visit -->
                 <TextView

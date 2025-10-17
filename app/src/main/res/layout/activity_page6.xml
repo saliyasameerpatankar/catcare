@@ -6,7 +6,7 @@
     android:orientation="vertical"
     android:background="@android:color/white"
     android:padding="16dp"
-    tools:context="com.saveetha.myapp.Page6">
+    tools:context="com.simats.myapp.Page6">
 
     <!-- Welcome Section -->
     <LinearLayout
@@ -35,7 +35,8 @@
             android:layout_height="24dp"
             android:src="@drawable/ic_baseline_search_24"
             android:contentDescription="Search"
-            android:padding="2dp"/>
+            android:padding="2dp"
+            android:visibility="gone"/>
     </LinearLayout>
 
     <!-- Empty State View -->

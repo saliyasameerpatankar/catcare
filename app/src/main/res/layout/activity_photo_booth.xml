@@ -12,9 +12,8 @@
         android:layout_height="?attr/actionBarSize"
         android:background="#6A1B9A"
         android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
-        app:title="Photo Booth"
-        app:titleTextColor="@android:color/white"
-        app:navigationIcon="@drawable/ic_back_arrow" />
+        app:title="Photo Gallery"
+        app:titleTextColor="@android:color/white" />
 
     <!-- Cute header -->
     <TextView
@@ -35,9 +34,25 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:layout_below="@id/headerText"
+        android:layout_above="@id/instructionText"
         android:layout_marginTop="12dp"
         android:padding="8dp"
         android:clipToPadding="false" />
+
+    <!-- Extra instruction message (fixed text visibility) -->
+    <TextView
+        android:id="@+id/instructionText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/fabCamera"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="Tap the camera to add photos. Long press the captured image to share or delete 📸"
+        android:textColor="#7B1FA2"
+        android:textSize="14sp" />
 
     <!-- Floating action button for camera -->
     <com.google.android.material.floatingactionbutton.FloatingActionButton
@@ -49,6 +64,6 @@
         android:layout_margin="16dp"
         android:contentDescription="Take Photo"
         app:backgroundTint="#8E24AA"
-        app:srcCompat="@drawable/camera" />
+        app:srcCompat="@drawable/ic_camera" />
 
 </RelativeLayout>

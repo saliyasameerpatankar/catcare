@@ -171,11 +171,11 @@
         android:layout_margin="16dp"
         android:text="Delete Task"
         android:textAllCaps="false"
-        android:textColor="#A258F1"
-        android:backgroundTint="@android:color/white"
-        android:background="@drawable/delete_button_border"
+        android:textColor="@android:color/holo_red_dark"
+        android:backgroundTint="#A258F1"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"
+         />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

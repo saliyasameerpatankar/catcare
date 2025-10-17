@@ -1,6 +1,5 @@
 <resources>
-    <style name="CircleImage" parent="">
-        <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">50%</item>
+    <style name="Theme.Myapp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/white</item>
     </style>
 </resources>
